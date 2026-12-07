@@ -7,7 +7,7 @@
     <link>https://www.qtfm.cn/channels/287342/</link>
     <description>根据蜻蜓FM “《晓声长谈》持续更新” 频道自动生成 RSS 订阅源，仅用于个人订阅收听。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 10:22:43 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 23:57:30 -0000</lastBuildDate>
     <ttl>15</ttl>
     <itunes:author>蜻蜓 FM</itunes:author>
     <itunes:image href="https://upload-up.qtfm.cn/user/27279bada6117c48eaf08223b173aa28/1670412425_0001-1044643275.png" />
@@ -20,12 +20,32 @@
     <itunes:explicit>false</itunes:explicit>
 
     <item>
+      <title>2026 1204 婆婆跟人私奔，公公拎包住进我家</title>
+      <link>https://www.qtfm.cn/channels/287342/programs/35749409/</link>
+      <guid isPermaLink="false">qtfm-287342-35749409</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 -0000</pubDate>
+      <description>2026 1204 婆婆跟人私奔，公公拎包住进我家</description>
+      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35749409?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796687850706&amp;sign=9679bcfd41f9061085cd8bac50a6c0b4" type="audio/mpeg" length="1" />
+      <itunes:duration>47:49</itunes:duration>
+    </item>
+
+    <item>
+      <title>2026 1203 “旧账”没清，丈夫又爱上AI美女</title>
+      <link>https://www.qtfm.cn/channels/287342/programs/35749408/</link>
+      <guid isPermaLink="false">qtfm-287342-35749408</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 -0000</pubDate>
+      <description>2026 1203 “旧账”没清，丈夫又爱上AI美女</description>
+      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35749408?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796687850706&amp;sign=d9b1b12a1c56b7923799352f38497511" type="audio/mpeg" length="1" />
+      <itunes:duration>48:05</itunes:duration>
+    </item>
+
+    <item>
       <title>2026 1202 结婚12年，丈夫背着我恋爱了？</title>
       <link>https://www.qtfm.cn/channels/287342/programs/35720802/</link>
       <guid isPermaLink="false">qtfm-287342-35720802</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 -0000</pubDate>
       <description>2026 1202 结婚12年，丈夫背着我恋爱了？</description>
-      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35720802?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796638963906&amp;sign=ed9bcae9986141dae354ea79f186953f" type="audio/mpeg" length="1" />
+      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35720802?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796687850706&amp;sign=4d66352c0464ecc2eeaf013db91d3eb7" type="audio/mpeg" length="1" />
       <itunes:duration>42:00</itunes:duration>
     </item>
 
@@ -35,7 +55,7 @@
       <guid isPermaLink="false">qtfm-287342-35720801</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 -0000</pubDate>
       <description>2026 1201 大爷为“真爱”奔赴异地</description>
-      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35720801?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796638963906&amp;sign=fd98352a1adf47a89f1284e7db3dd2ed" type="audio/mpeg" length="1" />
+      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35720801?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796687850706&amp;sign=d406093ddd3cbe84b1c3f0c92c4f4a08" type="audio/mpeg" length="1" />
       <itunes:duration>52:35</itunes:duration>
     </item>
 
@@ -45,7 +65,7 @@
       <guid isPermaLink="false">qtfm-287342-35710144</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 -0000</pubDate>
       <description>2026 1130 我撞破妻子和邻居的“秘密”</description>
-      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35710144?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796638963906&amp;sign=ef9b052f7606da056227174d83bca91b" type="audio/mpeg" length="1" />
+      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35710144?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796687850706&amp;sign=8aca4cd85c0bf1341e3c35f12eef9e92" type="audio/mpeg" length="1" />
       <itunes:duration>46:55</itunes:duration>
     </item>
 
@@ -55,7 +75,7 @@
       <guid isPermaLink="false">qtfm-287342-35710143</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 -0000</pubDate>
       <description>2026 1126 七年了，男方家三人三套算盘</description>
-      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35710143?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796638963906&amp;sign=d4ce43b7533c3540e7f18088abe86aba" type="audio/mpeg" length="1" />
+      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35710143?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796687850706&amp;sign=68152bb440a0e3d289d9e1a3510eeded" type="audio/mpeg" length="1" />
       <itunes:duration>48:29</itunes:duration>
     </item>
 
@@ -65,7 +85,7 @@
       <guid isPermaLink="false">qtfm-287342-35641221</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 -0000</pubDate>
       <description>2026 1125 儿子工资不够花，父母成了“提款机”</description>
-      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35641221?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796638963906&amp;sign=7c061f456b8fbc08f3d2fbeee966cce9" type="audio/mpeg" length="1" />
+      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35641221?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796687850706&amp;sign=f347798c10127696e75b6d8a7aa46fb5" type="audio/mpeg" length="1" />
       <itunes:duration>43:30</itunes:duration>
     </item>
 
@@ -75,7 +95,7 @@
       <guid isPermaLink="false">qtfm-287342-35617249</guid>
       <pubDate>Wed, 25 Nov 2026 00:00:00 -0000</pubDate>
       <description>2026 1124 老丈人偏心儿子，逮着女儿薅</description>
-      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35617249?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796638963906&amp;sign=52adbed501b1b07f49607546ee66622d" type="audio/mpeg" length="1" />
+      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35617249?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796687850706&amp;sign=f5d0d39c81f31a7f02e20b535c713342" type="audio/mpeg" length="1" />
       <itunes:duration>45:02</itunes:duration>
     </item>
 
@@ -85,7 +105,7 @@
       <guid isPermaLink="false">qtfm-287342-35605565</guid>
       <pubDate>Tue, 24 Nov 2026 00:00:00 -0000</pubDate>
       <description>2026 1123 交往2年，领证成了我一个人的心事</description>
-      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35605565?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796638963906&amp;sign=31a199506adbfd8c97e045b165983a2b" type="audio/mpeg" length="1" />
+      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35605565?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796687850706&amp;sign=2cedb15ddfc65cd549e96a79d8cd5d41" type="audio/mpeg" length="1" />
       <itunes:duration>50:02</itunes:duration>
     </item>
 
@@ -95,7 +115,7 @@
       <guid isPermaLink="false">qtfm-287342-35589929</guid>
       <pubDate>Mon, 23 Nov 2026 00:00:00 -0000</pubDate>
       <description>2026 1119 开会气走领导，我该咋收场？</description>
-      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35589929?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796638963906&amp;sign=e27df05cbf9be6d50828450d2b729ef0" type="audio/mpeg" length="1" />
+      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35589929?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796687850706&amp;sign=a28f0663a6058bab6e80af6791115d55" type="audio/mpeg" length="1" />
       <itunes:duration>37:12</itunes:duration>
     </item>
 
@@ -105,7 +125,7 @@
       <guid isPermaLink="false">qtfm-287342-35563353</guid>
       <pubDate>Thu, 19 Nov 2026 00:00:00 -0000</pubDate>
       <description>2026 1118 姑姑借我名贷款买房，反手起诉我？</description>
-      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35563353?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796638963906&amp;sign=2f69ad08915e80b60256f557636a4fce" type="audio/mpeg" length="1" />
+      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35563353?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796687850706&amp;sign=2017da2a9efc4c62178034852f006cad" type="audio/mpeg" length="1" />
       <itunes:duration>48:37</itunes:duration>
     </item>
 
@@ -115,7 +135,7 @@
       <guid isPermaLink="false">qtfm-287342-35559749</guid>
       <pubDate>Wed, 18 Nov 2026 00:00:00 -0000</pubDate>
       <description>2026 1117 聊天记录里，藏着我不认识的丈夫</description>
-      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35559749?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796638963906&amp;sign=787700f6304285a939657de9295e8d15" type="audio/mpeg" length="1" />
+      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35559749?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796687850706&amp;sign=54b3326889e1cc4ae6b672da3216bfb4" type="audio/mpeg" length="1" />
       <itunes:duration>46:16</itunes:duration>
     </item>
 
@@ -125,7 +145,7 @@
       <guid isPermaLink="false">qtfm-287342-35552660</guid>
       <pubDate>Tue, 17 Nov 2026 00:00:00 -0000</pubDate>
       <description>2026 1116 二婚的代价：给“别人”养孩子</description>
-      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35552660?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796638963906&amp;sign=cd2bd4cbd64afa6dfdadfb5c0520053a" type="audio/mpeg" length="1" />
+      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35552660?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796687850706&amp;sign=70552388fac697fca3ab6a3230dc96d4" type="audio/mpeg" length="1" />
       <itunes:duration>50:14</itunes:duration>
     </item>
 
@@ -135,7 +155,7 @@
       <guid isPermaLink="false">qtfm-287342-35547821</guid>
       <pubDate>Mon, 16 Nov 2026 00:00:00 -0000</pubDate>
       <description>2026 1113 离异女儿被小鲜肉“围攻”</description>
-      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35547821?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796638963906&amp;sign=ea85e9f9685371f715d40d1d7035076a" type="audio/mpeg" length="1" />
+      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35547821?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796687850706&amp;sign=e049c9006d2b8ebdd984d69c09cbdb51" type="audio/mpeg" length="1" />
       <itunes:duration>48:43</itunes:duration>
     </item>
 
@@ -145,7 +165,7 @@
       <guid isPermaLink="false">qtfm-287342-35547820</guid>
       <pubDate>Mon, 16 Nov 2026 00:00:00 -0000</pubDate>
       <description>2026 1112 父子闹成这样，根源竟在母亲身上</description>
-      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35547820?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796638963906&amp;sign=e72ecaa578a7a2ed83d5632ef67aa27b" type="audio/mpeg" length="1" />
+      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35547820?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796687850706&amp;sign=0b35daa174939b447388a3cfa60fd6cc" type="audio/mpeg" length="1" />
       <itunes:duration>47:56</itunes:duration>
     </item>
 
@@ -155,7 +175,7 @@
       <guid isPermaLink="false">qtfm-287342-35505569</guid>
       <pubDate>Thu, 12 Nov 2026 00:00:00 -0000</pubDate>
       <description>2026 1111 女朋友移情别恋，我连删好友都舍不得</description>
-      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35505569?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796638963906&amp;sign=16db901a2e4779986e109dba4193a637" type="audio/mpeg" length="1" />
+      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35505569?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796687850706&amp;sign=31884e0b9640c8dc72a2eedeaf408b6e" type="audio/mpeg" length="1" />
       <itunes:duration>47:54</itunes:duration>
     </item>
 
@@ -165,7 +185,7 @@
       <guid isPermaLink="false">qtfm-287342-35491062</guid>
       <pubDate>Wed, 11 Nov 2026 00:00:00 -0000</pubDate>
       <description>2026 1110 六旬母亲的“烧心”爱好</description>
-      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35491062?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796638963906&amp;sign=10f8794e7b07a583f21265434a80472b" type="audio/mpeg" length="1" />
+      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35491062?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796687850706&amp;sign=772eaa972e275b49d9ba0b1cf2860253" type="audio/mpeg" length="1" />
       <itunes:duration>45:54</itunes:duration>
     </item>
 
@@ -175,7 +195,7 @@
       <guid isPermaLink="false">qtfm-287342-35470695</guid>
       <pubDate>Tue, 10 Nov 2026 00:00:00 -0000</pubDate>
       <description>2026 1109 初二孩子没朋友，根源竟在当父母的</description>
-      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35470695?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796638963906&amp;sign=ba90ec9db54ac0ef1082315c3c5750b0" type="audio/mpeg" length="1" />
+      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35470695?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796687850706&amp;sign=61241b5a88bc218aa387cdb33187f06e" type="audio/mpeg" length="1" />
       <itunes:duration>50:33</itunes:duration>
     </item>
 
@@ -185,7 +205,7 @@
       <guid isPermaLink="false">qtfm-287342-35451008</guid>
       <pubDate>Mon, 09 Nov 2026 00:00:00 -0000</pubDate>
       <description>2026 1106 中年妻子，一人扛三代人的重任</description>
-      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35451008?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796638963906&amp;sign=ecfb00224364f5061b603cb29e4e57a3" type="audio/mpeg" length="1" />
+      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35451008?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796687850706&amp;sign=86978ad1bfd01e4b3f60b18ae4c5fc26" type="audio/mpeg" length="1" />
       <itunes:duration>49:11</itunes:duration>
     </item>
 
@@ -195,7 +215,7 @@
       <guid isPermaLink="false">qtfm-287342-35414832</guid>
       <pubDate>Fri, 06 Nov 2026 00:00:00 -0000</pubDate>
       <description>2026 1105 孩子毕业没工作，一劝就离家出走</description>
-      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35414832?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796638963906&amp;sign=22c2d648b0e246ea861a344713dfcd46" type="audio/mpeg" length="1" />
+      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35414832?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796687850706&amp;sign=a8f09d59258b808fa2a7b745a18ebf68" type="audio/mpeg" length="1" />
       <itunes:duration>43:46</itunes:duration>
     </item>
 
@@ -205,7 +225,7 @@
       <guid isPermaLink="false">qtfm-287342-35414831</guid>
       <pubDate>Fri, 06 Nov 2026 00:00:00 -0000</pubDate>
       <description>2026 1104 技校到底有谁在？儿子开学2个月就要转学</description>
-      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35414831?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796638963906&amp;sign=4aa83d3b69f83f89bf9ea591f6c9979b" type="audio/mpeg" length="1" />
+      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35414831?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796687850706&amp;sign=83448ec60608a961091b352849dca48d" type="audio/mpeg" length="1" />
       <itunes:duration>44:13</itunes:duration>
     </item>
 
@@ -215,7 +235,7 @@
       <guid isPermaLink="false">qtfm-287342-35349742</guid>
       <pubDate>Wed, 04 Nov 2026 00:00:00 -0000</pubDate>
       <description>2026 1103 二胎家庭，天天上演“世子之争”</description>
-      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35349742?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796638963906&amp;sign=bd1eedf1ef04697855824dd05f7065b9" type="audio/mpeg" length="1" />
+      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35349742?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796687850706&amp;sign=ab43d9b23e9ee548ebc563ffb31cb325" type="audio/mpeg" length="1" />
       <itunes:duration>46:24</itunes:duration>
     </item>
 
@@ -225,7 +245,7 @@
       <guid isPermaLink="false">qtfm-287342-35349741</guid>
       <pubDate>Wed, 04 Nov 2026 00:00:00 -0000</pubDate>
       <description>2026 1102 小姨子撞见姐夫的“秘密”！</description>
-      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35349741?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796638963906&amp;sign=d00d45dc0b79c285fc8684e042a96354" type="audio/mpeg" length="1" />
+      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35349741?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796687850706&amp;sign=5e9a3847abbd2f7e47c5206d951a1344" type="audio/mpeg" length="1" />
       <itunes:duration>43:34</itunes:duration>
     </item>
 
@@ -235,7 +255,7 @@
       <guid isPermaLink="false">qtfm-287342-35310283</guid>
       <pubDate>Mon, 02 Nov 2026 00:00:00 -0000</pubDate>
       <description>2026 1030 二婚不领证，先要10万“保障金”</description>
-      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35310283?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796638963906&amp;sign=103d2938ef36d8c40e8112d3c978b251" type="audio/mpeg" length="1" />
+      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35310283?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796687850706&amp;sign=b1010a8ea605cfa45cfe8bd8c054c61d" type="audio/mpeg" length="1" />
       <itunes:duration>35:36</itunes:duration>
     </item>
 
@@ -245,7 +265,7 @@
       <guid isPermaLink="false">qtfm-287342-35310282</guid>
       <pubDate>Mon, 02 Nov 2026 00:00:00 -0000</pubDate>
       <description>2026 1029 结婚多年，妻子的手机密码是个谜</description>
-      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35310282?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796638963906&amp;sign=f2fce7149136c0c61a6374b1b7ca7f01" type="audio/mpeg" length="1" />
+      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35310282?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796687850706&amp;sign=239d95c81782ef82ce224093e300e1c7" type="audio/mpeg" length="1" />
       <itunes:duration>33:40</itunes:duration>
     </item>
 
@@ -255,7 +275,7 @@
       <guid isPermaLink="false">qtfm-287342-35245724</guid>
       <pubDate>Thu, 29 Oct 2026 00:00:00 -0000</pubDate>
       <description>2026 1028 和丈夫分居多年，母亲的遗产该不该防他？</description>
-      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35245724?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796638963906&amp;sign=2cb2274a50f02b5e7736defc67ca256b" type="audio/mpeg" length="1" />
+      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35245724?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796687850706&amp;sign=91af9913f78a0395746e283b428dd7df" type="audio/mpeg" length="1" />
       <itunes:duration>47:16</itunes:duration>
     </item>
 
@@ -265,7 +285,7 @@
       <guid isPermaLink="false">qtfm-287342-35310071</guid>
       <pubDate>Mon, 02 Nov 2026 00:00:00 -0000</pubDate>
       <description>2026 1027 妻子业务被同事抢，幕后黑手显而易见</description>
-      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35310071?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796638963906&amp;sign=1cc88c85659fe6d4c2e3dbf55312fa63" type="audio/mpeg" length="1" />
+      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35310071?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796687850706&amp;sign=d70c695adfac2e2b606817fe89eb5d66" type="audio/mpeg" length="1" />
       <itunes:duration>46:47</itunes:duration>
     </item>
 
@@ -275,7 +295,7 @@
       <guid isPermaLink="false">qtfm-287342-35225302</guid>
       <pubDate>Wed, 28 Oct 2026 00:00:00 -0000</pubDate>
       <description>2026 1026 恋爱1年，女友还住在前夫家</description>
-      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35225302?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796638963906&amp;sign=f0d068ddf055e01f39c29a1362583545" type="audio/mpeg" length="1" />
+      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35225302?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796687850706&amp;sign=deb3e06a3e638e5b34dc28261becb999" type="audio/mpeg" length="1" />
       <itunes:duration>46:26</itunes:duration>
     </item>
 
@@ -285,7 +305,7 @@
       <guid isPermaLink="false">qtfm-287342-35225301</guid>
       <pubDate>Wed, 28 Oct 2026 00:00:00 -0000</pubDate>
       <description>2026 1023 女儿替母亲争产：一场自以为是的孝顺</description>
-      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35225301?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796638963906&amp;sign=f2ee46a0aebf50193aa902714d6e8643" type="audio/mpeg" length="1" />
+      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35225301?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796687850706&amp;sign=f1cfbff87a05c4c4517f8fea125a50c5" type="audio/mpeg" length="1" />
       <itunes:duration>41:38</itunes:duration>
     </item>
 
@@ -295,28 +315,8 @@
       <guid isPermaLink="false">qtfm-287342-35225300</guid>
       <pubDate>Wed, 28 Oct 2026 00:00:00 -0000</pubDate>
       <description>2026 1022 前半生碌碌无为，30岁还在内耗</description>
-      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35225300?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796638963906&amp;sign=812fd4426ba7e550fc236e61e895db03" type="audio/mpeg" length="1" />
+      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35225300?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796687850706&amp;sign=3bbc280dc228aec2e16bd1a42b5188ec" type="audio/mpeg" length="1" />
       <itunes:duration>45:41</itunes:duration>
-    </item>
-
-    <item>
-      <title>2026 1021 30岁已婚男的三角恋“死局”</title>
-      <link>https://www.qtfm.cn/channels/287342/programs/35225299/</link>
-      <guid isPermaLink="false">qtfm-287342-35225299</guid>
-      <pubDate>Wed, 28 Oct 2026 00:00:00 -0000</pubDate>
-      <description>2026 1021 30岁已婚男的三角恋“死局”</description>
-      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35225299?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796638963906&amp;sign=90031e28dda0210f36c1e73511d66eeb" type="audio/mpeg" length="1" />
-      <itunes:duration>47:37</itunes:duration>
-    </item>
-
-    <item>
-      <title>2026 1020 考好了就是抄的？班主任的神逻辑</title>
-      <link>https://www.qtfm.cn/channels/287342/programs/35225298/</link>
-      <guid isPermaLink="false">qtfm-287342-35225298</guid>
-      <pubDate>Wed, 28 Oct 2026 00:00:00 -0000</pubDate>
-      <description>2026 1020 考好了就是抄的？班主任的神逻辑</description>
-      <enclosure url="https://audio.qtfm.cn/audiostream/redirect/287342/35225298?access_token=&amp;device_id=MOBILESITE&amp;qingting_id=&amp;t=1796638963906&amp;sign=d3836a5bd5a44fc39eb08e4e18d242e9" type="audio/mpeg" length="1" />
-      <itunes:duration>52:16</itunes:duration>
     </item>
 
   </channel>
